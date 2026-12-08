@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Listas com Arrays em JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Listas com Arrays</h1>
+      <p>Atividade prática de JavaScript: métodos de arrays e operações manuais.</p>
+    </header>
+
+    <section class="card">
+      <h2>Minha lista</h2>
+      <p class="hint">Adicione, remova, procure e visualize os elementos da lista.</p>
+      <div class="input-row">
+        <input id="itemInput" type="text" placeholder="Digite um item..." aria-label="Novo item">
+        <button id="addMethodBtn">Adicionar (push)</button>
+        <button id="addManualBtn" class="secondary">Adicionar manualmente</button>
+      </div>
+      <div class="list-box">
+        <ol id="listOutput"></ol>
+        <p id="emptyMessage" class="empty">A lista está vazia. Adicione um item!</p>
+      </div>
+      <div class="button-row">
+        <button id="removeEndBtn" class="danger">Remover último (pop)</button>
+        <button id="removeStartBtn" class="danger">Remover primeiro (shift)</button>
+        <button id="removeManualBtn" class="secondary">Remover último manualmente</button>
+        <button id="clearBtn" class="outline">Limpar lista</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Buscar item</h2>
+      <div class="input-row">
+        <input id="searchInput" type="text" placeholder="Qual item deseja procurar?" aria-label="Item para busca">
+        <button id="searchBtn">Buscar</button>
+      </div>
+      <p id="searchResult" class="result">Digite um item para começar a busca.</p>
+    </section>
+
+    <section class="card">
+      <h2>Operações com métodos de array</h2>
+      <p>Os botões abaixo demonstram métodos nativos do JavaScript.</p>
+      <div class="button-row">
+        <button id="sortBtn">Ordenar (sort)</button>
+        <button id="reverseBtn">Inverter (reverse)</button>
+        <button id="mapBtn">Mostrar em maiúsculas (map)</button>
+        <button id="filterBtn">Filtrar itens com mais de 3 letras (filter)</button>
+      </div>
+      <p id="methodResult" class="result">O resultado das operações aparecerá aqui.</p>
+    </section>
+
+    <section class="card explanation">
+      <h2>O que foi utilizado?</h2>
+      <ul>
+        <li><strong>push()</strong>: adiciona um elemento ao final da lista.</li>
+        <li><strong>pop()</strong>: remove o último elemento.</li>
+        <li><strong>shift()</strong>: remove o primeiro elemento.</li>
+        <li><strong>forEach()</strong>: percorre os elementos para exibi-los na tela.</li>
+        <li><strong>includes()</strong>: verifica se um item existe na lista.</li>
+        <li><strong>indexOf()</strong>: encontra a posição de um item.</li>
+        <li><strong>map()</strong> e <strong>filter()</strong>: criam resultados a partir da lista.</li>
+        <li><strong>Operações manuais</strong>: usam índices e alteração de tamanho para inserir ou remover elementos sem push/pop.</li>
+      </ul>
+    </section>
+    <footer>Atividade — Implementação de Listas com Arrays</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
